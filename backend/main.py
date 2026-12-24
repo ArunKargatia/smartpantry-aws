@@ -5,12 +5,15 @@ from sqlalchemy.exc import SQLAlchemyError
 
 from database import get_db
 from fastapi import FastAPI
+from routers.pantry import router as pantry_router
 
 app = FastAPI(
     title="SmartPantry API",
     description="Grocery and pantry inventory management API",
     version="1.0.0"
 )
+
+app.include_router(pantry_router)
 
 
 @app.get("/")

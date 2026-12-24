@@ -1,0 +1,9 @@
+SmartPantry database migrations
+
+Run Alembic commands from the backend directory, for example:
+
+    alembic current
+    alembic revision --autogenerate -m "describe the schema change"
+    alembic upgrade head
+
+Do not apply or generate migrations without reviewing the resulting schema change.
